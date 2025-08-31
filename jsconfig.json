@@ -1,0 +1,9 @@
+// filepath: d:\React\SERVERACTIONS\server-form-actions\jsconfig.json
+{
+  "compilerOptions": {
+    "baseUrl": "src",
+    "paths": {
+      "@/*": ["*"]
+    }
+  }
+}
